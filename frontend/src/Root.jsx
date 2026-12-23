@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import App from './App.jsx'
-import Wizard from './wizard.jsx'
+import Wizard from './Wizard.jsx'
 import History from './History.jsx'
 import './theme.css'
 
