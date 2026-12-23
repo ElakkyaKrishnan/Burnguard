@@ -1,0 +1,102 @@
+.app { max-width: 1100px; margin: 0 auto; padding: 0 20px 40px; }
+ 
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 0; border-bottom: 1px solid #e1e4e8; margin-bottom: 24px;
+}
+header h1 { margin: 0; font-size: 22px; color: #1f4e79; }
+nav button {
+  border: none; background: none; font-size: 15px; padding: 8px 14px;
+  cursor: pointer; border-radius: 6px; color: #52606d;
+}
+nav button.active { background: #dce6f1; color: #1f4e79; font-weight: 600; }
+ 
+h2 { font-size: 18px; margin: 28px 0 12px; }
+.muted { color: #7b8794; }
+.error {
+  background: #fdecea; color: #b71c1c; padding: 12px 16px; border-radius: 8px;
+}
+ 
+.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.cards.three { grid-template-columns: repeat(3, 1fr); }
+.card {
+  background: #fff; border: 1px solid #e1e4e8; border-radius: 10px; padding: 16px;
+}
+.card .label { font-size: 13px; color: #7b8794; }
+.card .value { font-size: 28px; font-weight: 700; margin-top: 4px; }
+.card.red .value { color: #c62828; }
+.card.green .value { color: #2e7d32; }
+ 
+.toolbar { display: flex; align-items: center; gap: 16px; margin: 24px 0 10px; }
+.toolbar label { cursor: pointer; }
+ 
+table { width: 100%; border-collapse: collapse; background: #fff;
+  border: 1px solid #e1e4e8; border-radius: 10px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 12px; font-size: 14px;
+  border-bottom: 1px solid #eef0f2; vertical-align: top; }
+th { background: #f0f3f7; font-size: 13px; color: #52606d; }
+tr.row { cursor: pointer; }
+tr.row:hover { background: #f7f9fc; }
+td.reason { color: #52606d; font-size: 13px; }
+ 
+.bar {
+  width: 90px; height: 8px; background: #e8ebef; border-radius: 4px;
+  display: inline-block;
+}
+.bar .fill { height: 100%; border-radius: 4px; }
+.fill.red { background: #e53935; }
+.fill.green { background: #43a047; }
+.score-text { margin-left: 8px; font-variant-numeric: tabular-nums; }
+ 
+.badge { padding: 3px 9px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+.badge.red { background: #fdecea; color: #c62828; }
+.badge.green { background: #e8f5e9; color: #2e7d32; }
+.tag { padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+.tag.accept { background: #e8f5e9; color: #2e7d32; }
+.tag.retest { background: #fff4e0; color: #b26a00; }
+.tag.scrap { background: #fdecea; color: #c62828; }
+ 
+button.more, button.back {
+  margin-top: 12px; padding: 8px 14px; border: 1px solid #c5cbd3;
+  background: #fff; border-radius: 6px; cursor: pointer; font-size: 14px;
+}
+button.back { margin: 0 0 14px; }
+ 
+.title-row { display: flex; align-items: center; gap: 12px; }
+.title-row h2 { margin: 0; font-size: 24px; }
+.reason-box {
+  background: #fff; border: 1px solid #e1e4e8; border-left: 4px solid #e53935;
+  border-radius: 8px; padding: 12px 16px; margin-top: 16px; }
+.reason-box.ok { border-left-color: #43a047; }
+ 
+.decision { background: #fff; border: 1px solid #e1e4e8; border-radius: 10px;
+  padding: 16px; margin-top: 16px; }
+.decision .buttons { display: flex; gap: 10px; margin: 10px 0; }
+.decision button { padding: 8px 16px; border-radius: 6px; border: 1px solid #c5cbd3;
+  background: #fff; cursor: pointer; font-size: 14px; font-weight: 600; }
+.decision button.accept { color: #2e7d32; }
+.decision button.retest { color: #b26a00; }
+.decision button.scrap { color: #c62828; }
+.decision input { width: 100%; padding: 8px; border: 1px solid #c5cbd3;
+  border-radius: 6px; box-sizing: border-box; font-size: 14px; }
+.decision .message { margin-top: 10px; font-size: 14px; }
+ 
+.charts { display: grid; gap: 14px; margin-top: 8px; }
+.chart-box {
+  background: #fff; border: 1px solid #e1e4e8; border-radius: 10px;
+  padding: 12px 14px;
+}
+.chart-box h3 { margin: 0 0 6px; font-size: 14px; color: #52606d; }
+.chart-box svg { width: 100%; height: auto; display: block; }
+.chart-box text { font-size: 11px; fill: #7b8794; }
+ 
+table.features td:first-child { color: #52606d; }
+table.numbers td { font-variant-numeric: tabular-nums; }
+.note { font-size: 14px; color: #52606d; margin-top: 8px; }
+
+.export { margin-left: auto; display: flex; gap: 8px; }
+a.button {
+  padding: 7px 12px; border: 1px solid #c5cbd3; background: #fff;
+  border-radius: 6px; color: #1f4e79; font-size: 14px; text-decoration: none;
+}
+a.button:hover { background: #f0f3f7; }

@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+:root { --ink: #0e3a3d; --mid: #5d8284; --line: #d3e8e7; --coral: #ff5a3c; --deep: #c93a20; --card: rgba(255,255,255,.72); }
+body { margin: 0; min-height: 100vh; display: block; color: var(--ink); background: radial-gradient(90% 80% at 50% 42%, #fafefd, #f1fbfa 55%, #e3f4f3) fixed; font-family: 'JetBrains Mono', monospace; }
+#root { width: 100%; max-width: none; margin: 0; padding: 0; border: 0; display: block; min-height: 100vh; text-align: left; }
+
+.mx-head { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; }
+.mx-logo { background: var(--coral); color: #fff; padding: 24px 32px; font-weight: 600; letter-spacing: .14em; text-decoration: none; }
+.mx-head nav { display: flex; flex-wrap: wrap; gap: 28px; padding: 0 16px; }
+.mx-head nav a { color: var(--mid); text-decoration: none; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; padding: 6px 0; border-bottom: 2px solid transparent; }
+.mx-head nav a[aria-current] { color: var(--ink); border-color: var(--coral); }
+.mx-kicker { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; color: var(--mid); }
+
+.mx-hero { position: relative; display: flex; align-items: center; height: calc(100vh - 130px); min-height: 520px; }
+.mx-hero iframe { position: absolute; top: 0; right: 0; width: 66%; height: 100%; border: 0; }
+.mx-copy { position: relative; max-width: 34rem; margin-left: 6vw; pointer-events: none; }
+.mx-copy h1 { font: 700 clamp(2.2rem, 4.2vw, 3.8rem)/1.08 Inter, sans-serif; letter-spacing: -.01em; margin: 16px 0 32px; color: var(--ink); }
+.mx-copy em { font-style: normal; color: var(--coral); margin-left: 6px; }
+.mx-copy ul { list-style: none; padding: 0; margin: 0 0 32px; }
+.mx-copy li { background: var(--card); border-left: 4px solid var(--coral); padding: 14px 18px; margin-bottom: 12px; font-size: .88rem; letter-spacing: .06em; box-shadow: 0 4px 20px rgba(40,110,110,.07); }
+.mx-start { pointer-events: auto; display: inline-block; padding: 14px 28px; background: var(--deep); color: #fff; text-decoration: none; letter-spacing: .14em; text-transform: uppercase; font-size: .8rem; }
+
+.mx-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 1100px; margin: 0 auto; padding: 80px 24px; }
+.mx-cards a { background: var(--card); padding: 24px; color: inherit; text-decoration: none; border: 1px solid #fff; box-shadow: 0 4px 20px rgba(40,110,110,.07); }
+.mx-cards a:hover, .mx-cards a:focus-visible { border-color: var(--coral); }
+.mx-cards h2 { display: flex; justify-content: space-between; font-size: .9rem; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 12px; border-left: 4px solid var(--coral); padding-left: 10px; }
+.mx-cards h2 span { color: #9dbcbc; font-weight: 400; }
+.mx-cards p { font-size: .82rem; line-height: 1.6; color: var(--mid); }
+
+.mx-page { position: relative; z-index: 1; max-width: 760px; margin: 0 0 0 8vw; padding: 32px 24px; }
+.mx-float { position: fixed; right: 0; bottom: 6vh; width: 340px; height: 400px; border: 0; pointer-events: none; animation: bob 6s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-18px); } }
+@media (prefers-reduced-motion: reduce) { .mx-float { animation: none; } }
+@media (max-width: 1150px) { .mx-float { display: none; } .mx-page { margin: 0 auto; } }
+@media (max-width: 820px) { .mx-hero { display: block; } .mx-hero iframe { position: static; width: 100%; height: 420px; } .mx-copy { margin: 0 24px; } }
+
+.mx-page h1, .mx-page h2, .mx-page h3 { font-family: Inter, sans-serif; color: var(--ink); }
+.mx-page button, .mx-page input, .mx-page select { font-family: inherit; }
+.mx-page .wz { margin: 0; padding: 0; }
+.mx-page .wz button, .mx-page .wz input, .mx-page .wz select { background: var(--card); border-color: var(--line); border-radius: 0; }
+.mx-page .wz button[aria-pressed='true'], .mx-page .wz .wz-next { background: var(--deep); border-color: var(--deep); color: #fff; }
+.mx-page table { width: 100%; border-collapse: collapse; background: var(--card); font-size: .8rem; }
+.mx-page th, .mx-page td { padding: 12px; border-bottom: 1px solid var(--line); text-align: left; }
+.history { overflow-x: auto; }
