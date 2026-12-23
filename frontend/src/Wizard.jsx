@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import './wizard.css'
 
-const API = 'http://127.0.0.1:8000'
+const API = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 const FIELDS = [
   ['voltage', 'Test voltage (V)'], ['current', 'Normal current (A)'],
   ['temperature', 'Test temperature (°C)'], ['max_voltage', 'Voltage limit (V)'],

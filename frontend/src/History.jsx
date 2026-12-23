@@ -5,7 +5,7 @@ export default function History() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch('http://127.0.0.1:8000/live/history')
+    fetch(`${API}/live/history`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then(setRows)
       .catch(() => setError('Cannot load the history. Start uvicorn, then reload.'))
@@ -26,7 +26,7 @@ export default function History() {
               <tr key={r.id}>
                 <td>{r.created_at}</td><td>{r.part}</td><td>{r.mission}</td>
                 <td>{r.source}</td><td>{r.score.toFixed(2)}</td><td>{r.verdict}</td>
-                <td><a href={`http://127.0.0.1:8000/live/history/${r.id}/report.pdf`}>PDF</a></td>
+                <td><a href={`${API}/live/history/${r.id}/report.pdf`}>PDF</a></td>
               </tr>
             ))}
           </tbody>
